@@ -1,5 +1,7 @@
 -- glad
 
+require("premake", ">=5.0.0")
+
 project "glad"
   kind "StaticLib"
   language "C"
